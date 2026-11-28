@@ -3,7 +3,7 @@ title: Sobre
 subject: Guia - da aposta ao investimento
 ---
 
-O Guia: da aposta ao investimento é o produto educacional da dissertação de mestrado de Tales Souza da Rocha no
+O Guia: da aposta ao investimento é o produto educacional da dissertação de mestrado de Tales Sousa da Rocha no
 PROFMAT da Universidade Federal do Cariri.
 
 ## A dissertação
